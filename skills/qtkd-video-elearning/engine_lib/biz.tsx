@@ -924,7 +924,7 @@ export const LiveDemo: React.FC<{steps: LiveStep[]; tool: string; srcW?: number;
  * at = giây trong video quay lúc thao tác thật xảy ra, cur = vị trí bấm (toạ độ video gốc), cam = khung zoom [x, y, rộng].
  * Đoạn video của bước phát thật từ (at − lead) tới bước sau; nếu lời giảng dài hơn, khung hình dừng ở cuối đoạn.
  */
-export type RecStep = {t: number; at: number; cur?: [number, number]; act?: 'click' | 'type' | 'move' | 'none'; cam?: [number, number, number]; say?: string; key?: string; hl?: Rect[]};
+export type RecStep = {t: number; at: number; cur?: [number, number]; act?: 'click' | 'type' | 'move' | 'none'; cam?: [number, number, number]; say?: string; key?: string; hl?: Rect[]; hold?: number};
 export const RecDemo: React.FC<{src: string; steps: RecStep[]; tool: string; srcW: number; srcH: number; winW?: number; winH?: number; title?: string; lead?: number; showCursor?: boolean}> =
   ({src, steps, tool, srcW, srcH, winW = 1180, winH = 600, title = 'Từng bước', lead = 0.8, showCursor = false}) => {
   const frame = useCurrentFrame();
