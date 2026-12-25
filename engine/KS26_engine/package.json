@@ -1,0 +1,24 @@
+{
+  "name": "ks26-video-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bộ máy dựng video bài học KS26 (Rikkei Education): giọng VieNeu-TTS + Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "test-render": "remotion render Test out/test.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.539",
+    "@remotion/transitions": "4.0.539",
+    "@remotion/paths": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "@remotion/layout-utils": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.4.5"
+  }
+}
